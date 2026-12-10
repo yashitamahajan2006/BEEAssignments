@@ -1,0 +1,111 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #222;
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 15px;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+    background-color: #fff;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #888;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+button {
+    border: none;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.fetch-btn {
+    background-color: #dceeff;
+    color: #1685d8;
+}
+
+.add-btn {
+    background-color: #d9f4e4;
+    color: #16834b;
+}
+
+.update-btn {
+    background-color: #fbe6d9;
+    color: #a65b29;
+}
+
+.delete-btn {
+    background-color: #f9dddd;
+    color: #d34242;
+}
+
+button:hover {
+    opacity: 0.75;
+}
+
+.message {
+    color: #16834b;
+    font-weight: 600;
+    font-size: 14px;
+    margin: 25px 8px;
+}
+
+h2 {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 25px 0;
+}
+
+.product-card {
+    border-top: 1px solid #e5e5e5;
+    padding: 20px 0;
+}
+
+.product-card p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+.product-card p:last-child {
+    margin-bottom: 5px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 15px;
+    }
+
+    .button-group {
+        gap: 8px;
+    }
+}
